@@ -2,7 +2,7 @@
 session_start();
 
 // === CONFIG ===
-$GEMINI_API_KEY = "AIzaSyCaT94Bqz-AYdrbQo816b9GXdCDEVeakQU";
+$GEMINI_API_KEY = "your api key";
 $uploadDir = __DIR__ . "/uploads/";
 
 // === Ensure uploads folder exists ===
@@ -155,4 +155,5 @@ $jobDesc
     $_SESSION['error'] = "Please upload a valid PDF file.";
     header('Location: index.php');
     exit();
+
 }
